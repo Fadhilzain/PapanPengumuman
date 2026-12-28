@@ -12,8 +12,8 @@ Pengumuman yang sudah lewat tanggalnya otomatis pindah ke arsip.
 
 | Route | Peran | Nama | NIM |
 |---|---|---|---|
-| m0 | Ketua | Fadhil Zain | 103012400329 |
-| m1 | Anggota | Muhammad Alfian Nurhakim | 103012400377 |
+| m0 | Ketua | Muhammad Alfian Nurhakim | 103012400377 |
+| m1 | Anggota | Fadhil Muhammad | 103012400329 |
 | m2 | Anggota | Kevin Habri Adreva | 103012400007 |
 | m3 | Anggota | Fikri Rahmatullah | 103012400067 |
 | m4 | Anggota | Revalina Rasyidin | 103012400156 |
