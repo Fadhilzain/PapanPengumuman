@@ -32,11 +32,11 @@ CREATE TABLE IF NOT EXISTS pengumuman (
 
 -- Data anggota Kelompok 4 — anggota lain mengisi baris m1..m4 lewat pull request
 INSERT IGNORE INTO anggota (route_id, nim, nama) VALUES
-  ('m0', '103012400329', 'Fadhil Zain'),
-  ('m1', '103012400377', 'Muhammad Alfian Nurhakim'),
-  ('m2', '00000000002', 'Nama Anggota 2'),
-  ('m3', '00000000003', 'Nama Anggota 3'),
-  ('m4', '00000000004', 'Nama Anggota 4');
+  ('m0', '103012400377', 'Muhammad Alfian Nurhakim'),
+  ('m1', '103012400329', 'Fadhil Muhammad Zain'),
+  ('m2', '103012400007', 'Kevin Habri Adreva'),
+  ('m3', '103012400067', 'Fikri Rahmatullah'),
+  ('m4', '103012400156', 'Revalina Rasyidin');
 
 -- Data contoh (id tetap agar tidak berlipat saat diimpor ulang)
 INSERT IGNORE INTO pengumuman (id, route_id, judul, isi, kategori, tanggal_kedaluwarsa) VALUES
