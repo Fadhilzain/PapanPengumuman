@@ -29,8 +29,8 @@ try {
     <?php include __DIR__ . '/partials/served_by.php'; ?>
     <nav class="bar__right" aria-label="Menu">
       <span class="bar__server"><span class="dot"></span>ROUTE <b data-served-route><?= e(strtoupper(MEMBER_ROUTE)) ?></b></span>
-      <a href="index.php" class="bar__link">VERSI LANDING</a>
-      <a href="../index.php" class="bar__link">PERSONAL</a>
+      <a href="./" class="bar__link">VERSI LANDING</a>
+      <a href="../" class="bar__link">PERSONAL</a>
     </nav>
   </header>
 

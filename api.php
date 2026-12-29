@@ -27,7 +27,7 @@ function kirim_json(int $kode, array $data): void
 /** Tanpa JavaScript: kembali ke halaman form dengan pesan status. */
 function kembali(bool $ok, string $pesan = ''): void
 {
-    $tujuan = 'index.php?status=' . ($ok ? 'ok' : 'gagal') . ($pesan !== '' ? '&pesan=' . rawurlencode($pesan) : '');
+    $tujuan = './?status=' . ($ok ? 'ok' : 'gagal') . ($pesan !== '' ? '&pesan=' . rawurlencode($pesan) : '');
     header('Location: ' . $tujuan . ($ok ? '#pengumuman' : '#tulis'), true, 303);
     exit;
 }

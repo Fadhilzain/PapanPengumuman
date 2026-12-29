@@ -26,11 +26,11 @@ try {
       <?php foreach ($__terbaru as $p): ?>
         <li class="ringkasan__item">
           <span class="ringkasan__kategori"><?= e($p['kategori']) ?></span>
-          <a class="ringkasan__judul" href="app/index.php#pengumuman"><?= e($p['judul']) ?></a>
+          <a class="ringkasan__judul" href="app/#pengumuman"><?= e($p['judul']) ?></a>
           <span class="ringkasan__tanggal">Berlaku s/d <?= e(tgl_id($p['tanggal_kedaluwarsa'])) ?></span>
         </li>
       <?php endforeach; ?>
     </ul>
   <?php endif; ?>
-  <a class="ringkasan__lanjut" href="app/index.php">Buka Papan Pengumuman →</a>
+  <a class="ringkasan__lanjut" href="app/">Buka Papan Pengumuman →</a>
 </div>

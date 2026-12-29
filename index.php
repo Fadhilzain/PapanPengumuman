@@ -35,7 +35,7 @@ $pesan  = $_GET['pesan'] ?? '';
       <a href="#pengumuman">PENGUMUMAN</a>
       <a href="#tulis">TULIS</a>
       <a href="#server">SERVER</a>
-      <a href="../index.php">PERSONAL</a>
+      <a href="../">PERSONAL</a>
     </nav>
   </header>
 
